@@ -1,0 +1,107 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 03:24:50,641 [    INFO] Validating 75 files
+2026-12-13 03:25:00,162 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:25:00,198 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:25:00,347 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:25:00,628 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:25:00,900 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:25:01,109 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:25:01,304 [    INFO] [1/75] sub-BH519/sub-BH519_ses-20231022T163921_ecephys.nwb: 1 issue
+2026-12-13 03:25:01,400 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:25:01,407 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:25:01,416 [    INFO] [2/75] sub-BH519/sub-BH519_ses-20231018T184827_ecephys.nwb: 1 issue
+2026-12-13 03:25:01,423 [    INFO] [3/75] sub-BH519/sub-BH519_ses-20231013T121604_ecephys.nwb: 1 issue
+2026-12-13 03:25:01,766 [    INFO] [4/75] sub-BH519/sub-BH519_ses-20231026T152635_ecephys.nwb: 1 issue
+2026-12-13 03:25:02,053 [    INFO] [5/75] sub-BH519/sub-BH519_ses-20231026T144609_ecephys.nwb: 1 issue
+2026-12-13 03:25:02,236 [    INFO] [6/75] sub-BH527/sub-BH527_ses-20231030T000325_ecephys.nwb: 1 issue
+2026-12-13 03:25:02,410 [    INFO] [7/75] sub-BH527/sub-BH527_ses-20240304T222814_ecephys.nwb: 1 issue
+2026-12-13 03:25:02,728 [    INFO] [8/75] sub-BH527/sub-BH527_ses-20231201T162833_ecephys.nwb: 1 issue
+2026-12-13 03:25:04,235 [    INFO] [9/75] sub-BH527/sub-BH527_ses-20231029T233334_ecephys.nwb: 1 issue
+2026-12-13 03:25:04,354 [    INFO] [10/75] sub-BH527/sub-BH527_ses-20240305T165812_ecephys.nwb: 1 issue
+2026-12-13 03:25:04,466 [    INFO] [11/75] sub-BH514/sub-BH514_ses-20240309T183140_ecephys.nwb: 1 issue
+2026-12-13 03:25:04,759 [    INFO] [12/75] sub-BH514/sub-BH514_ses-20240309T184852_ecephys.nwb: 1 issue
+2026-12-13 03:25:05,069 [    INFO] [13/75] sub-BH514/sub-BH514_ses-20240309T183856_ecephys.nwb: 1 issue
+2026-12-13 03:25:05,214 [    INFO] [14/75] sub-BH514/sub-BH514_ses-20240309T185729_ecephys.nwb: 1 issue
+2026-12-13 03:25:05,336 [    INFO] [15/75] sub-BH521/sub-BH521_ses-20240309T145624_ecephys.nwb: 1 issue
+2026-12-13 03:25:06,034 [    INFO] [16/75] sub-BH521/sub-BH521_ses-20240206T222855_ecephys.nwb: 1 issue
+2026-12-13 03:25:07,534 [    INFO] [17/75] sub-BH521/sub-BH521_ses-20240206T162653_ecephys.nwb: 1 issue
+2026-12-13 03:25:07,548 [    INFO] [18/75] sub-BH521/sub-BH521_ses-20240309T142951_ecephys.nwb: 1 issue
+2026-12-13 03:25:07,621 [    INFO] [19/75] sub-BH521/sub-BH521_ses-20240206T145744_ecephys.nwb: 1 issue
+2026-12-13 03:25:07,648 [    INFO] [20/75] sub-BH506/sub-BH506_ses-20240308T203635_ecephys.nwb: 1 issue
+2026-12-13 03:25:08,056 [    INFO] [21/75] sub-BH506/sub-BH506_ses-20240309T154317_ecephys.nwb: 1 issue
+2026-12-13 03:25:08,191 [    INFO] [22/75] sub-BH506/sub-BH506_ses-20231026T172706_ecephys.nwb: 1 issue
+2026-12-13 03:25:08,477 [    INFO] [23/75] sub-BH506/sub-BH506_ses-20231026T231103_ecephys.nwb: 1 issue
+2026-12-13 03:25:09,044 [    INFO] [24/75] sub-BH506/sub-BH506_ses-20231026T222022_ecephys.nwb: 1 issue
+2026-12-13 03:25:10,501 [    INFO] [25/75] sub-BH506/sub-BH506_ses-20240308T150612_ecephys.nwb: 1 issue
+2026-12-13 03:25:10,510 [    INFO] [26/75] sub-BH506/sub-BH506_ses-20231026T155106_ecephys.nwb: 1 issue
+2026-12-13 03:25:10,804 [    INFO] [27/75] sub-BH506/sub-BH506_ses-20231018T181609_ecephys.nwb: 1 issue
+2026-12-13 03:25:10,842 [    INFO] [28/75] sub-BH506/sub-BH506_ses-20240309T162519_ecephys.nwb: 1 issue
+2026-12-13 03:25:11,024 [    INFO] [29/75] sub-BH526/sub-BH526_ses-20240130T184318_ecephys.nwb: 1 issue
+2026-12-13 03:25:11,129 [    INFO] [30/75] sub-BH526/sub-BH526_ses-20231029T191050_ecephys.nwb: 1 issue
+2026-12-13 03:25:11,412 [    INFO] [31/75] sub-BH526/sub-BH526_ses-20231029T172456_ecephys.nwb: 1 issue
+2026-12-13 03:25:11,907 [    INFO] [32/75] sub-BH526/sub-BH526_ses-20240130T195206_ecephys.nwb: 1 issue
+2026-12-13 03:25:13,498 [    INFO] [33/75] sub-BH526/sub-BH526_ses-20231029T192529_ecephys.nwb: 1 issue
+2026-12-13 03:25:13,679 [    INFO] [34/75] sub-BH526/sub-BH526_ses-20231029T184425_ecephys.nwb: 1 issue
+2026-12-13 03:25:14,063 [    INFO] [35/75] sub-BH497/sub-BH497_ses-20240310T145814_ecephys.nwb: 1 issue
+2026-12-13 03:25:14,113 [    INFO] [36/75] sub-BH497/sub-BH497_ses-20240310T145053_ecephys.nwb: 1 issue
+2026-12-13 03:25:14,244 [    INFO] [37/75] sub-BH497/sub-BH497_ses-20240310T143729_ecephys.nwb: 1 issue
+2026-12-13 03:25:14,271 [    INFO] [38/75] sub-BH526/sub-BH526_ses-20231029T182226_ecephys.nwb: 1 issue
+2026-12-13 03:25:14,507 [    INFO] [39/75] sub-BH497/sub-BH497_ses-20240310T150748_ecephys.nwb: 1 issue
+2026-12-13 03:25:15,073 [    INFO] [40/75] sub-BH497/sub-BH497_ses-20240310T152652_ecephys.nwb: 1 issue
+2026-12-13 03:25:16,394 [    INFO] [41/75] sub-BH512/sub-BH512_ses-20231013T125904_ecephys.nwb: 1 issue
+2026-12-13 03:25:16,852 [    INFO] [42/75] sub-BH512/sub-BH512_ses-20240309T174222_ecephys.nwb: 1 issue
+2026-12-13 03:25:17,482 [    INFO] [43/75] sub-BH512/sub-BH512_ses-20240503T224059_ecephys.nwb: 1 issue
+2026-12-13 03:25:17,485 [    INFO] [44/75] sub-BH512/sub-BH512_ses-20231017T111224_ecephys.nwb: 1 issue
+2026-12-13 03:25:17,731 [    INFO] [45/75] sub-BH512/sub-BH512_ses-20231017T133912_ecephys.nwb: 1 issue
+2026-12-13 03:25:17,757 [    INFO] [46/75] sub-BH512/sub-BH512_ses-20240309T183140_ecephys.nwb: 1 issue
+2026-12-13 03:25:18,036 [    INFO] [47/75] sub-BH512/sub-BH512_ses-20240309T185729_ecephys.nwb: 1 issue
+2026-12-13 03:25:18,285 [    INFO] [48/75] sub-BH512/sub-BH512_ses-20240309T183856_ecephys.nwb: 1 issue
+2026-12-13 03:25:19,790 [    INFO] [49/75] sub-BH512/sub-BH512_ses-20231013T144925_ecephys.nwb: 1 issue
+2026-12-13 03:25:19,816 [    INFO] [50/75] sub-BH512/sub-BH512_ses-20240309T173451_ecephys.nwb: 1 issue
+2026-12-13 03:25:20,423 [    INFO] [51/75] sub-BH512/sub-BH512_ses-20231017T150024_ecephys.nwb: 1 issue
+2026-12-13 03:25:20,839 [    INFO] [52/75] sub-BH508/sub-BH508_ses-20230827T235425_ecephys.nwb: 1 issue
+2026-12-13 03:25:20,887 [    INFO] [53/75] sub-BH512/sub-BH512_ses-20240309T184852_ecephys.nwb: 1 issue
+2026-12-13 03:25:21,285 [    INFO] [54/75] sub-BH508/sub-BH508_ses-20240307T151910_ecephys.nwb: 1 issue
+2026-12-13 03:25:21,486 [    INFO] [55/75] sub-BH508/sub-BH508_ses-20231012T200751_ecephys.nwb: 1 issue
+2026-12-13 03:25:21,695 [    INFO] [56/75] sub-BH508/sub-BH508_ses-20230827T140843_ecephys.nwb: 1 issue
+2026-12-13 03:25:22,885 [    INFO] [57/75] sub-BH508/sub-BH508_ses-20230818T232609_ecephys.nwb: 1 issue
+2026-12-13 03:25:23,104 [    INFO] [58/75] sub-BH508/sub-BH508_ses-20240307T002354_ecephys.nwb: 1 issue
+2026-12-13 03:25:23,314 [    INFO] [59/75] sub-BH508/sub-BH508_ses-20240307T131948_ecephys.nwb: 1 issue
+2026-12-13 03:25:23,606 [    INFO] [60/75] sub-BH508/sub-BH508_ses-20240307T161026_ecephys.nwb: 1 issue
+2026-12-13 03:25:24,079 [    INFO] [61/75] sub-BH508/sub-BH508_ses-20231022T185210_ecephys.nwb: 1 issue
+2026-12-13 03:25:24,494 [    INFO] [62/75] sub-BH508/sub-BH508_ses-20230827T172257_ecephys.nwb: 1 issue
+2026-12-13 03:25:24,680 [    INFO] [63/75] sub-BH498/sub-BH498_ses-20240306T184536_ecephys.nwb: 1 issue
+2026-12-13 03:25:25,348 [    INFO] [64/75] sub-BH498/sub-BH498_ses-20240310T143729_ecephys.nwb: 1 issue
+2026-12-13 03:25:26,018 [    INFO] [65/75] sub-BH498/sub-BH498_ses-20240305T200606_ecephys.nwb: 1 issue
+2026-12-13 03:25:26,152 [    INFO] [66/75] sub-BH498/sub-BH498_ses-20240310T150748_ecephys.nwb: 1 issue
+2026-12-13 03:25:26,512 [    INFO] [67/75] sub-BH498/sub-BH498_ses-20240310T145814_ecephys.nwb: 1 issue
+2026-12-13 03:25:26,832 [    INFO] [68/75] sub-BH498/sub-BH498_ses-20240305T204552_ecephys.nwb: 1 issue
+2026-12-13 03:25:26,920 [    INFO] [69/75] sub-BH498/sub-BH498_ses-20240306T175805_ecephys.nwb: 1 issue
+2026-12-13 03:25:27,516 [    INFO] [70/75] sub-BH498/sub-BH498_ses-20240305T191833_ecephys.nwb: 1 issue
+2026-12-13 03:25:27,673 [    INFO] [71/75] sub-BH498/sub-BH498_ses-20240306T231317_ecephys.nwb: 1 issue
+2026-12-13 03:25:28,196 [    INFO] [72/75] sub-BH498/sub-BH498_ses-20240306T124227_ecephys.nwb: 1 issue
+2026-12-13 03:25:29,176 [    INFO] [73/75] sub-BH498/sub-BH498_ses-20240310T152652_ecephys.nwb: 1 issue
+2026-12-13 03:25:29,223 [    INFO] [74/75] sub-BH498/sub-BH498_ses-20230906T180913_ecephys.nwb: 1 issue
+2026-12-13 03:25:29,770 [    INFO] [75/75] sub-BH498/sub-BH498_ses-20240310T145053_ecephys.nwb: 1 issue
+2026-12-13 03:25:30,979 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 150
+By severity:
+  WARNING: 75
+  INFO: 75
+By validator:
+  dandi: 75
+  nwbinspector: 75
+By standard:
+  DANDI-LAYOUT: 75
+  N/A: 75
+2026-12-13 03:25:30,980 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-03.24.48Z-3821.log
+2026-12-13 03:25:31,616 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-03.25.31Z-21600.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
